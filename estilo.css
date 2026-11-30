@@ -1,0 +1,24 @@
+:root {
+    --rojo: #c1121f;
+    --negro: #160004;
+    --blanco: #feeede;
+}
+body {
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+.paper {
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+
+a {
+color: var(--rojo);
+}
+
+.paper-btn{
+background-color: var(--rojo);
+color: var(--blanco);
+}
+
+.modal .modal-body {max-width: 850px; width 95%;}

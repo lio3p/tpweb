@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TP3</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css">
+
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <nav class="border fixed split-nav">
+    <div class="nav-brand"><h3><a href="#inicio">TP3</a></h3></div>
+    <div class="collapsible">
+      <input id="menu" type="checkbox" name="menu">
+      <label for="menu">
+        <div class="bar1"></div><div class="bar2"></div><div class="bar3"></div>
+      </label>
+      <div class="collapsible-body">
+        <ul class="inline">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="paper container">
+
+    <section id="inicio">
+      <h1>Cartas a una Señorita en Paris</h1>
+      <p>Un juego sobre encontrar conejos escondidos en una habitacion desordeada.</p>
+      <label for="modal-juego"class="paper-btn">Jugar</label>
+      <input class="modal-state" id="modal-juego" type="checkbox">
+<div class="modal">
+  <label class="modal-bg" for="modal-juego"></label>
+  <div class="modal-body">
+    <label class="btn-close" for="modal-juego">X</label>
+<iframe src="tpfinalparte2/index.html" width="850" height="410" style="border:0;"></iframe>
+  </div>
+</div>
+    </section>
+
+    <section id="proceso">
+      <h2>Proceso</h2>
+      <h3>Capas del fodo y conejos:</h3>
+      
+      <div class="row">
+        <div class="sm-6 md-4 col"><img src="img/background.png" alt="fondo sin objetos"></div>
+        <div class="sm-6 md-4 col"><img src="img/background1.png" alt="capa 1"></div>
+        <div class="sm-6 md-4 col"><img src="img/background2.png" alt="capa 2"></div>
+        <div class="sm-6 md-4 col"><img src="img/background3.png" alt="capa 3"></div>
+        <div class="sm-6 md-4 col"><img src="img/background4.png" alt="capa 4"></div>
+        <div class="sm-6 md-4 col"><img src="img/background5.png" alt="capa 5"></div>
+        <div class="sm-6 md-4 col"><img src="img/bunny0.png" alt="variante de conejo 1"></div>
+        <div class="sm-6 md-4 col"><img src="img/bunny1.png" alt="variante de conejo 2"></div>
+        <div class="sm-6 md-4 col"><img src="img/bunny2.png" alt="variante de conejo 3"></div>
+      </div>
+      <h3>Ilustraciones favoritas de la aventura grafica:</h3>
+        <div class="row">
+            <div class="sm-6 md-4 col"><img src="img/p0.png" alt="ilustracion 1"></div>
+            <div class="sm-6 md-4 col"><img src="img/p13.png" alt="ilustracion 2"></div>
+            <div class="sm-6 md-4 col"><img src="img/p17.png" alt="ilustracion 3"></div>
+    </section>
+
+    <section id="equipo">
+      <h2>Equipo</h2>
+      <div class="row">
+        <div class="sm-6 md-4 col">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="card-title">Sebastian Lopez Alegre</h3>
+                    <p class="card-text">Se encargo de la mayoria del codigo del juego.</p>
+                </div>
+            </div>
+        </div>
+        <div class="sm-6 md-4 col">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="card-title">Thiago Lionel Costa</h3>
+                    <p class="card-text">Se encargo de las ilustraciones del juego.</p>
+                </div>
+            </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
